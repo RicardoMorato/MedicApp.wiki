@@ -48,6 +48,7 @@ Abaixo estão listadas algumas funcionalidades iniciais, pensadas para a versão
 # Gestão de Consumo de Medicamentos
 
 > Como usuário, quero poder registrar as doses e a posologia dos medicamentos que utilizo, para melhor acompanhar meus tratamentos
+
 > Como usuário, quero receber notificações em horários pré-agendados por mim, para lembrar de tomar os medicamentos
 
 - Mesmo que o medicamento não esteja disponível na nossa base de dados, devemos deixar o usuário cadastrar as notificações

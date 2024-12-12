@@ -1,1 +1,3 @@
--
+Nosso time utiliza estratégias ágeis para compor a metodologia de trabalho no MedicApp. Focando em uma documentação sucinta, mas capaz de responder às nossas perguntas e constantes feedback loops com nossos clientes. Além disso, também bebemos da fonte do Kent Beck e do XP, visando sempre a qualidade e testabilidade do software.
+
+No dia-a-dia, utilizamos ferramentas como o [nosso quadro Kanban](https://github.com/users/RicardoMorato/projects/2/views/1) para track das atividades e visibilidade para o time.

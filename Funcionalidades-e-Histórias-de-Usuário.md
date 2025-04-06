@@ -21,29 +21,30 @@ Abaixo estão listadas algumas funcionalidades iniciais, pensadas para a versão
 - Pedir apenas:
     - Nome do medicamento
     - Princípio ativo
-    - Se é genérico ou não
-    - Caso não seja genérico, qual a marca
+    - Concentração
 
 # Pesquisa de Medicamentos
 
-> Como usuário, quero conseguir pesquisar por medicamentos no MedicApp, para facilitar a busca de informações dos medicamentos que utilizo no dia-a-dia.
+> Como usuário, quero conseguir pesquisar por medicamentos e por fármacos no MedicApp, para facilitar a busca de informações dos medicamentos que utilizo no dia-a-dia.
 
 - Permitir que o usuário pesquise medicamentos pelo nome ou substância ativa
-- Exibir informações completas, como posologia, efeitos colaterais, contra indicações e interações medicamentosas
+- Exibir informações completas, como nome, concentração e princípio ativo
 
 
 # Alertas de Interações Medicamentosas
 
-> Como usuário, quero ser alertado sobre possíveis interações medicamentosas que possam ocorrer entre dois ou mais remédios que eu esteja utilizando, para minha segurança física e psicológica.
+> Como usuário, quero ser alertado sobre possíveis interações medicamentosas que possam ocorrer entre dois ou mais fármacos para minha segurança.
 
-- Informar automaticamente o usuário sobre possíveis interações medicamentosas entre os remédios cadastrados, incluindo orientações básicas de segurança
-- Esse alerta deve ser disparado no momento que o usuário cadastrar ou pesquisar um medicamento que possua interações com qualquer outro cadastrado anteriormente
+- Informar automaticamente o usuário sobre possíveis interações medicamentosas entre os 2 fármacos escolhidos, incluindo orientações básicas de segurança
+- Esse alerta deve ser disparado no momento que o usuário clicar no botão de verificar possível interação, retornando se há uma interação, e em caso de ter, informações detalhadas dessa interação, contendo possível gravidade, efeito e possível tempo até o início da interação ocorrer.
 
 # Consulta de Bula dos Medicamentos
 
 > Como usuário, quero ter acesso às bulas dos medicamentos que utilizo diretamente pelo MedicApp, para facilitar meu acesso à informação.
 
 - Apresentar o conteúdo completo e atualizado da bula em formato PDF para o usuário
+
+Esse foi o essencial do nosso app até o momento, onde desenvolvemos a nossa base, futuramente pretendemos adicionar novas funcionalidades também, como por exemplo :
 
 # Gestão de Consumo de Medicamentos
 

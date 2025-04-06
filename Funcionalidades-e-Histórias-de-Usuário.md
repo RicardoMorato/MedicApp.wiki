@@ -38,13 +38,13 @@ Abaixo estão listadas algumas funcionalidades iniciais, pensadas para a versão
 - Informar automaticamente o usuário sobre possíveis interações medicamentosas entre os 2 fármacos escolhidos, incluindo orientações básicas de segurança
 - Esse alerta deve ser disparado no momento que o usuário clicar no botão de verificar possível interação, retornando se há uma interação, e em caso de ter, informações detalhadas dessa interação, contendo possível gravidade, efeito e possível tempo até o início da interação ocorrer.
 
+# Esse foi o essencial do nosso app até o momento, onde desenvolvemos a nossa base, futuramente pretendemos adicionar novas funcionalidades também, como por exemplo :
+
 # Consulta de Bula dos Medicamentos
 
 > Como usuário, quero ter acesso às bulas dos medicamentos que utilizo diretamente pelo MedicApp, para facilitar meu acesso à informação.
 
 - Apresentar o conteúdo completo e atualizado da bula em formato PDF para o usuário
-
-Esse foi o essencial do nosso app até o momento, onde desenvolvemos a nossa base, futuramente pretendemos adicionar novas funcionalidades também, como por exemplo :
 
 # Gestão de Consumo de Medicamentos
 
